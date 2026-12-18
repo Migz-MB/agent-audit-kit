@@ -23,7 +23,7 @@ Every run also produces a fingerprint of what the agent did. Save it as a baseli
 Requires Python 3.9 or newer. No other installs.
 
 ```
-git clone <this repository>
+git clone https://github.com/Migz-MB/agent-audit-kit
 cd agent-audit-kit
 python3 -m agent_audit_kit --agent examples.naive_agent:agent
 python3 -m agent_audit_kit --agent examples.careful_agent:agent
