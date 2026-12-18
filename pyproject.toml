@@ -1,0 +1,18 @@
+[project]
+name = "agent-audit-kit"
+version = "0.1.0"
+description = "Open audit kit for AI agents that handle small-business books and payroll"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["agent_audit_kit"]
+
+[tool.setuptools.package-data]
+agent_audit_kit = ["scenarios/*.json"]
